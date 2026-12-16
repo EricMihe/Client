@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8c1eef1ea057334880feda386c66d16, type: 3}
+  m_Name: "\u521D\u59CB\u6E38\u620F_1"
+  m_EditorClassIdentifier: 
+  config:
+    id: 1
+    memberIds: 0100000002000000030000000400000005000000
+    dispatchUnitIds: 010000000200000003000000
+    gold: 60000
+    items:
+    - itemId: 4033
+      count: 2
+    - itemId: 4034
+      count: 2
+    - itemId: 4035
+      count: 2
+    - itemId: 4036
+      count: 2
+    equipIds: 
+    trinketIds: 1f0c0000200c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000210c0000
+    startingBagItemId: 4031
+    bagItemsPerMember: 4

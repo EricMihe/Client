@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fc1aea222be3314db47374e8e5c5d41, type: 3}
+  m_Name: "\u5267\u672C_40009"
+  m_EditorClassIdentifier: 
+  config:
+    id: 40009
+    name: "\u5546\u4EBA\u7684\u8C22\u793C"
+    timing: 0
+    nodes:
+    - speakerName: "\u5546\u4EBA"
+      text: "\u76AE\u5320\u90A3\u6279\u62A4\u5177\u5DF2\u7ECF\u53D1\u4E0B\u53BB\u4E86\uFF0C\u5B88\u591C\u7684\u6C11\u5175\u8BA9\u6211\u634E\u53E5\u8BDD\u8C22\u4F60\u4EEC\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices: []
+    - speakerName: "\u5546\u4EBA"
+      text: "\u8FD9\u70B9\u5FC3\u610F\u6536\u4E0B\u3002\u5F80\u540E\u6211\u644A\u5B50\u4E0A\u7684\u8D27\uFF0C\u5148\u7ED9\u4F60\u4EEC\u7559\u7740\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices: []

@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fc1aea222be3314db47374e8e5c5d41, type: 3}
+  m_Name: "\u5267\u672C_40022"
+  m_EditorClassIdentifier: 
+  config:
+    id: 40022
+    name: "\u6DF1\u591C\u6765\u5BA2"
+    timing: 0
+    nodes:
+    - speakerName: 
+      text: "\u591C\u91CC\uFF0C\u4E00\u4F4D\u88F9\u7740\u6597\u7BF7\u7684\u65C5\u4EBA\u53E9\u54CD\u4E86\u516C\u4F1A\u7684\u5927\u95E8\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: Icon/6
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices: []
+    - speakerName: "\u795E\u79D8\u65C5\u4EBA"
+      text: "\u6211\u5728\u8150\u6CBC\u8FB9\u4E0A\u89C1\u8FC7\u4E0D\u8BE5\u5B58\u5728\u7684\u4E1C\u897F\u2026\u2026\u4F60\u4EEC\uFF0C\u613F\u610F\u542C\u5417\uFF1F"
+      portraitOps:
+      - slot: 2
+        sprite: Icon/2
+        anim: 1
+      speakerSlot: 2
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices:
+      - text: "\u8FFD\u95EE\u90A3\u7A76\u7ADF\u662F\u4EC0\u4E48"
+        jumpToNode: 2
+        reportCustomId: 0
+        branchId: 0
+      - text: "\u5A49\u62D2\u4ED6\u7684\u8BF7\u6C42"
+        jumpToNode: 4
+        reportCustomId: 90204
+        branchId: 0
+    - speakerName: "\u795E\u79D8\u65C5\u4EBA"
+      text: "\u4E09\u4E2A\u8111\u888B\u7684\u9B54\u72AC\uFF0C\u8DB4\u5728\u6CBC\u6C14\u91CC\u7761\u89C9\u2014\u2014\u5B83\u7761\u7740\u7684\u65F6\u5019\uFF0C\u6574\u7247\u6CBC\u6CFD\u90FD\u5728\u53D1\u6296\u3002"
+      portraitOps:
+      - slot: 2
+        sprite: Icon/2
+        anim: 3
+      speakerSlot: 2
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 1
+      effectDuration: 0.3
+      choices: []
+    - speakerName: "\u961F\u957F"
+      text: "\u60C5\u62A5\u6211\u4EEC\u8BB0\u4E0B\u4E86\u3002\u7B49\u88C5\u5907\u9F50\u6574\uFF0C\u81EA\u4F1A\u53BB\u770B\u4E2A\u660E\u767D\u3002"
+      portraitOps:
+      - slot: 1
+        sprite: Icon/1
+        anim: 2
+      speakerSlot: 1
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices: []
+    - speakerName: 
+      text: "\u65C5\u4EBA\u7684\u8EAB\u5F71\u5F88\u5FEB\u6D88\u5931\u5728\u591C\u8272\u91CC\u3002"
+      portraitOps:
+      - slot: 2
+        sprite: Icon/2
+        anim: 4
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices: []

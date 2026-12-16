@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "Sprite_09_\u7CBE\u7075\u50CF\u7D20\u5316"
+  m_Shader: {fileID: 4800000, guid: 7410a9a651ff8b84baa29655ff643cfb, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _DissolveAmount: 0
+    - _DissolveEdgeWidth: 0.06
+    - _DissolveScale: 10
+    - _FlashAmount: 0
+    - _GradientAngle: 90
+    - _GradientStrength: 0
+    - _Grayscale: 0
+    - _HologramAmount: 0
+    - _HologramLines: 32
+    - _HologramSpeed: 1
+    - _HueShift: 0
+    - _HueSpeed: 0
+    - _OutlineWidth: 0
+    - _PixelSize: 8
+    - _PreviewTime: -1
+    - _ShineAngle: 30
+    - _ShineSpeed: 0.4
+    - _ShineStrength: 0
+    - _ShineWidth: 0.12
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UIMaskSoftnessX: 0
+    - _UIMaskSoftnessY: 0
+    - _UseUIAlphaClip: 0
+    - _WaveFrequency: 12
+    - _WaveSpeed: 2
+    - _WaveStrength: 0
+    - _WipeAmount: 0
+    - _WipeAngle: 90
+    - _WipeSoftness: 0.03
+    m_Colors:
+    - _ClipRect: {r: -2e+10, g: -2e+10, b: 2e+10, a: 2e+10}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DissolveEdgeColor: {r: 1, g: 0.45, b: 0.05, a: 1}
+    - _FlashColor: {r: 1, g: 1, b: 1, a: 1}
+    - _GradientBottom: {r: 0.15, g: 0.1, b: 0.6, a: 1}
+    - _GradientTop: {r: 1, g: 0.65, b: 0.2, a: 1}
+    - _HologramColor: {r: 0.1, g: 2, b: 2.5, a: 1}
+    - _OutlineColor: {r: 0.2, g: 1, b: 0.8, a: 1}
+    - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _TextureSampleAdd: {r: 0, g: 0, b: 0, a: 0}
+    - _UVRect: {r: 0, g: 0, b: 1, a: 1}
+  m_BuildTextureStacks: []

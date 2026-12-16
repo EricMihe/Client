@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Init.unity
+    guid: 671b0c8d93a6dee4e8868fcf38655f2a
+  - enabled: 1
+    path: Assets/Scenes/Begin.unity
+    guid: bb499ee323e50524ab90038d5564fd47
+  - enabled: 1
+    path: Assets/Scenes/Map.unity
+    guid: c6a22cb3a80aea34fb0e1dfc09427c6c
+  - enabled: 1
+    path: Assets/Scenes/TestScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/FIghtSences/F_5001.unity
+    guid: 054c0cfba1f236241af062bb07e19409
+  - enabled: 1
+    path: Assets/Scenes/FIghtSences/F_5002.unity
+    guid: d90ebe6a01c51784588bdd462d01d231
+  - enabled: 1
+    path: Assets/Scenes/FIghtSences/F_5005.unity
+    guid: 2c4aff7cac1f0fb4ab2589d223170e2d
+  - enabled: 1
+    path: Assets/Scenes/FIghtSences/E_5004.unity
+    guid: f2ea270e1ba973d4bbce8756caca1dd1
+  - enabled: 1
+    path: Assets/Scenes/FIghtSences/E_5006.unity
+    guid: a83fcb00d47a06f439d29509db27bae5
+  - enabled: 1
+    path: Assets/Scenes/InteractiveScenes/P_10001.unity
+    guid: f927b49e1e9776c4faa459954371de61
+  - enabled: 1
+    path: Assets/Scenes/InteractiveScenes/P_10002.unity
+    guid: c12bda08a6dd6604e8009e8cf3f3d420
+  - enabled: 1
+    path: Assets/Scenes/InteractiveScenes/S_10003.unity
+    guid: d1056e702b5897e4685782dd1c45a8c6
+  m_configObjects: {}

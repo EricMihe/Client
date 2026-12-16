@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21ac7ed0bc0196a4a9f6e1242f06d55d, type: 3}
+  m_Name: "\u884C\u52A8_1506"
+  m_EditorClassIdentifier: 
+  config:
+    id: 1506
+    name: "\u5486\u54EE\u8E0F\u5730"
+    tips: "\u5BF9\u6211\u65B9\u6240\u6709\u5355\u4F4D\u9020\u62104\u70B9\u4F24\u5BB3\uFF08\u591A\u4EBA\u6B8B\u8840\u65F6\u654C\u65B9\u66F4\u503E\u5411\u4F7F\u7528\uFF09"
+    category: 4
+    energyCost: 0
+    manaCost: 0
+    cdTimes: 1
+    cdRounds: 2
+    drawWeight: 1
+    targetType: 5
+    hits:
+    - effects:
+      - type: 0
+        value: 4
+        statusId: 0
+        applyTo: 0
+        damageMultiplier: 1
+        energyCostMultiplier: 1
+    repeatTimes: 1
+    maxLevel: 1
+    levelBonuses: []
+    levelRequires: []

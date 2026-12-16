@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9214e277728350b49a2dcbd86706bb09, type: 3}
+  m_Name: 场景交互物_50700
+  m_EditorClassIdentifier:
+  config:
+    id: 50700
+    title: 投放台
+    priceText:
+    hoverTips: 打开升级、合成所需的装备、饰品与材料投放页签
+    imagePath:
+    prefabPath:
+    type: 8
+    synthesisResultId: 0
+    consumeOnInteract: 0

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c99058772c31db649a98d77321908bd8, type: 3}
+  m_Name: "\u573A\u666F\u5E03\u5C40_E_5004"
+  m_EditorClassIdentifier: 
+  config:
+    id: 2109666811
+    sceneName: E_5004
+    pointRoot: Point
+    areaId: 0
+    dungeonRoom: 1
+    playerPoints: 010000000200000003000000
+    playerActionPoint: 4
+    enemyPoints: 
+    enemyActionPoint: 0
+    routePoints: 090000000a0000000b000000
+    routeConfigId: 50001
+    shopPoints: 
+    forgePoints: 
+    outputPoint: 25
+    moveSeconds: 0.2
+    enemyActSeconds: 0.45
+    placements:
+    - pointName: P_12
+      configId: 50002
+      enabled: 1

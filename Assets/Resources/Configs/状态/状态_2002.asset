@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3e91a4428090fe438ce893d4b18ebfa, type: 3}
+  m_Name: "\u72B6\u6001_2002"
+  m_EditorClassIdentifier: 
+  config:
+    id: 2002
+    icon: Icon/S_2002
+    name: "\u8FC5\u6377"
+    tips: "2\u56DE\u5408\u5185\u901F\u5EA6\u63D0\u53472\u70B9"
+    effectType: 2
+    value: 2
+    attributeType: 3
+    durationRounds: 2
+    startNextRound: 0

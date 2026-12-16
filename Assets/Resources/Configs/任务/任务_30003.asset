@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91a1a28374c931c47a32340520441d4f, type: 3}
+  m_Name: "\u4EFB\u52A1_30003"
+  m_EditorClassIdentifier: 
+  config:
+    id: 30003
+    name: "\u76AE\u5320\u7684\u59D4\u6258"
+    tips: "\u76AE\u5320\u60F3\u7528\u72FC\u76AE\u8D76\u5236\u4E00\u6279\u62A4\u5177\uFF0C\u6536\u96C65\u5F20\u72FC\u76AE\u4EA4\u7ED9\u4ED6"
+    type: 1
+    autoAccept: 0
+    preQuestIds: 32750000
+    preEventIds: 
+    requireAppear: 0
+    goals:
+    - goalType: 2
+      targetId: 4033
+      count: 5
+    rewardGold: 120
+    rewardExp: 0
+    rewardItems:
+    - itemId: 4034
+      count: 3
+    rewardEquipIds: c40b0000

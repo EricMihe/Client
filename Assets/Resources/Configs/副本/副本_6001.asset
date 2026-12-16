@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c27faa5e36bbdf44589f22ea4c269c24, type: 3}
+  m_Name: "\u526F\u672C_6001"
+  m_EditorClassIdentifier: 
+  config:
+    id: 6001
+    name: "\u5E7D\u6697\u68EE\u6797"
+    type: 0
+    nodes:
+    - name: "\u68EE\u6797\u5165\u53E3"
+      childIndices: 010000000200000003000000
+      rooms:
+      - roomId: 5001
+        weight: 5
+      - roomId: 5002
+        weight: 4
+      - roomId: 5004
+        weight: 2
+      spritePath: 
+    - name: "\u72FC\u7FA4\u5C0F\u5F84"
+      childIndices: 04000000
+      rooms:
+      - roomId: 5001
+        weight: 6
+      - roomId: 5004
+        weight: 2
+      spritePath: 
+    - name: "\u5E9F\u5F03\u8425\u5730"
+      childIndices: 0400000005000000
+      rooms:
+      - roomId: 5002
+        weight: 5
+      - roomId: 5004
+        weight: 3
+      - roomId: 5006
+        weight: 2
+      spritePath: 
+    - name: "\u8F66\u8F99\u6B8B\u8FF9"
+      childIndices: 05000000
+      rooms:
+      - roomId: 5006
+        weight: 5
+      - roomId: 5001
+        weight: 2
+      spritePath: 
+    - name: "\u5E7D\u6697\u6DF1\u5F84"
+      childIndices: 
+      rooms:
+      - roomId: 5005
+        weight: 4
+      - roomId: 5001
+        weight: 3
+      - roomId: 5002
+        weight: 2
+      spritePath: 
+    - name: "\u53E4\u6811\u4E4B\u5FC3"
+      childIndices: 
+      rooms:
+      - roomId: 5005
+        weight: 6
+      - roomId: 5004
+        weight: 1
+      spritePath: 
+    baseExp: 10
+    roomExpRate: 0.1
+    actExpRate: 0.1
+    failExpRate: 0.5
+    unlockEventId: 0

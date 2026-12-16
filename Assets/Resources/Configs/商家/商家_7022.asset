@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13f2fbb14b8ecc9409d0a9a6c966681f, type: 3}
+  m_Name: "\u5546\u5BB6_7022"
+  m_EditorClassIdentifier: 
+  config:
+    id: 7022
+    name: "\u79D8\u6CD5\u9970\u54C1\u884C"
+    tips: "\u4E0D\u5356\u6210\u54C1 \u540C\u6837\u7684\u6750\u6599\u4E0E\u91D1\u5E01\u80FD\u9020\u51FA\u66F4\u597D\u7684\u9970\u54C1"
+    serviceUnitIds: 
+    serviceParts: 
+    sellEnabled: 0
+    slotCount: 3
+    goodsPool: []
+    buyRate: 60
+    upgradeEnabled: 0
+    upgrades: []
+    craftEnabled: 1
+    crafts:
+    - resultEquipId: 3105
+      goldCost: 50
+      materials:
+      - itemId: 4033
+        count: 2
+    maintainEnabled: 0
+    maintain:
+      restoreAmount: 0
+      restorePercent: 100
+      goldCost: 0
+      materials: []
+    unlockEventId: 0
+    enterCustomEventId: 0

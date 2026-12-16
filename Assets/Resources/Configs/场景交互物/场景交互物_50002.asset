@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9214e277728350b49a2dcbd86706bb09, type: 3}
+  m_Name: 场景交互物_50002
+  m_EditorClassIdentifier:
+  config:
+    id: 50002
+    title: 篝火营地
+    priceText:
+    hoverTips: 在篝火旁休整，可保存到独立档位
+    imagePath:
+    prefabPath:
+    type: 7
+    synthesisResultId: 0
+    consumeOnInteract: 0

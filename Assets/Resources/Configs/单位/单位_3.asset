@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b822be163627cb848a7678eacb4b975a, type: 3}
+  m_Name: "\u5355\u4F4D_3"
+  m_EditorClassIdentifier: 
+  config:
+    id: 3
+    name: "\u672F\u58EB"
+    camp: 0
+    stamina: 5
+    life: 28
+    mana: 20
+    speed: 5
+    lifeCount: 1
+    learnActions:
+    - actionId: 1003
+      requireLevel: 1
+      weightOverride: 0
+    - actionId: 1004
+      requireLevel: 1
+      weightOverride: 0
+    - actionId: 1001
+      requireLevel: 2
+      weightOverride: 0
+    - actionId: 1005
+      requireLevel: 3
+      weightOverride: 0
+    - actionId: 1304
+      requireLevel: 1
+      weightOverride: 0
+    - actionId: 1303
+      requireLevel: 2
+      weightOverride: 0
+    - actionId: 1301
+      requireLevel: 4
+      weightOverride: 0
+    skillDrawCount: 5
+    initEquipIds: c70b0000c80b0000
+    bagCapacity: 4
+    maxLevel: 8
+    levelUpExpTable: 
+    levelUpBaseExp: 110
+    levelUpExpGrowth: 0.6
+    enemyPool: []
+    aiDecisions: []
+    loots: []
+    lootDropMin: 1
+    lootDropMax: 1

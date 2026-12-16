@@ -1,0 +1,2961 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fc1aea222be3314db47374e8e5c5d41, type: 3}
+  m_Name: "\u5267\u672C_40001"
+  m_EditorClassIdentifier: 
+  config:
+    id: 40001
+    name: "\u65B0\u7684\u5F81\u7A0B"
+    timing: 0
+    schemaVersion: 2
+    legacyNodeIds: []
+    nodes:
+    - nodeId: c9899726c5c8436890c320d290b860ca
+      speakerName: "\u5F15\u5BFC\u8005"
+      text: "\u6B22\u8FCE\u6765\u5230\u65B0\u7684\u5F81\u7A0B\u3002\u8FD9\u5EA7\u821E\u53F0\u4E0A\u7684\u4E00\u5207\u2014\u2014\u663E\u5B57\u3001\u6CE2\u6D6A\u3001\u95EA\u5149\u4E0E\u5206\u652F\u2014\u2014\u90FD\u5C06\u5728\u63A5\u4E0B\u6765\u7684\u65C5\u7A0B\u4E2D\u4E00\u4E00\u4E3A\u4F60\u5C55\u5F00\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices: []
+      timeline:
+        canvasSize: {x: 1920, y: 1080}
+        duration: 6.5
+        waitForInput: 1
+        explicitDuration: 0
+        inheritStage: 0
+        tracks:
+        - name: "\u80CC\u666F"
+          objectId: 
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 21300000, guid: 033b3b2bc461c57449ceb41c9f6b0f0e, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 2048, y: 1080}
+          position: {x: 0, y: 0}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 0.32, g: 0.32, b: 0.36, a: 1}
+          clips: []
+          properties: []
+        - name: "\u5F15\u5BFC\u8005"
+          objectId: guide
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 1
+          inheritPose: 0
+          sprite: {fileID: 21300000, guid: 9f806f06f51b3ad4199dc1f57a90fe7c, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 780, y: 780}
+          position: {x: -540, y: -240}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u81EA\u5DE6\u4FA7\u767B\u53F0"
+            id: 51cce3dce0a54dc69000ded131bebfee
+            effect: 0
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0
+            duration: 1.4
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: -1040, y: -240}
+            toPosition: {x: -540, y: -240}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          - name: "\u767B\u573A\u6DE1\u5165"
+            id: b1050c40825c4034a35c4de79e83ac45
+            effect: 1
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0
+            duration: 1.2
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: -540, y: -240}
+            toPosition: {x: -540, y: -240}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u6807\u9898"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u65B0\u7684\u5F81\u7A0B"
+          useNodeText: 0
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 60
+          alignment: 514
+          size: {x: 1740, y: 140}
+          position: {x: 0, y: 430}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 0.83, b: 0.5, a: 1}
+          clips: []
+          properties: []
+        - name: "\u8BF4\u660E"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u2014\u2014 \u65B0\u7248\u6F14\u51FA\u7CFB\u7EDF\u5B8C\u6574\u529F\u80FD\u6F14\u793A
+            \u2014\u2014"
+          useNodeText: 0
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 28
+          alignment: 514
+          size: {x: 1740, y: 60}
+          position: {x: 0, y: 366}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+          clips: []
+          properties: []
+        - name: "\u6B63\u6587"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 48
+          alignment: 514
+          size: {x: 900, y: 350}
+          position: {x: 370, y: -30}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u9010\u5B57\u5F39\u51FA"
+            id: 2cb8a6057bb04561a49feda4e5de08be
+            effect: 4
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.8
+            duration: 4.285714
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 1
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 1
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 370, y: -30}
+            toPosition: {x: 370, y: -30}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 14
+            characterDuration: 0.3
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0.6
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 0.55
+                value: 1.3
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u5F00\u573A\u95EA\u5149"
+          objectId: 
+          type: 2
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 600, y: 400}
+          position: {x: 0, y: 0}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u4F4E\u5F3A\u5EA6\u767D\u5149"
+            id: 0f60eb68092445518b993264556aa9bb
+            effect: 5
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.3
+            duration: 0.5
+            holdEnd: 0
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 0, y: 0}
+            toPosition: {x: 0, y: 0}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0.4
+            toOpacity: 0
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        waits: []
+        audio:
+        - id: ff9dc12b38b943598561787f6ceb2f55
+          name: "\u73AF\u5883\u97F3\u4E50"
+          kind: 2
+          clip: {fileID: 8300000, guid: 3137f927707fd8b4192ca92621ec4a48, type: 3}
+          start: 0
+          duration: 6.5
+          offset: 0
+          volume: 0.35
+          loop: 1
+          volumeCurve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+    - nodeId: 6d5ee4d42df046fc8f85602d94313a3e
+      speakerName: "\u5F15\u5BFC\u8005"
+      text: "\u770B\uFF0C\u6587\u5B57\u5982\u6C34\u9762\u822C\u8D77\u4F0F\uFF0C\u753B\u9762\u968F\u8282\u62CD\u8F7B\u98A4\u3002\u70B9\u51FB\u5C4F\u5E55\uFF0C\u53EF\u8BA9\u65F6\u95F4\u7EE7\u7EED\u524D\u884C\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices: []
+      timeline:
+        canvasSize: {x: 1920, y: 1080}
+        duration: 6.5
+        waitForInput: 1
+        explicitDuration: 0
+        inheritStage: 1
+        tracks:
+        - name: "\u5F15\u5BFC\u8005"
+          objectId: guide
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 1
+          ambientMotion: 0
+          persistAcrossNodes: 1
+          inheritPose: 1
+          sprite: {fileID: 21300000, guid: 9f806f06f51b3ad4199dc1f57a90fe7c, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 780, y: 780}
+          position: {x: -540, y: -240}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u8282\u62CD\u8F7B\u98A4"
+            id: 6f094c4eedb240ffaa5d6e570a715178
+            effect: 2
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.5
+            duration: 3.5
+            holdEnd: 0
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: -540, y: -240}
+            toPosition: {x: -540, y: -240}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 60, y: 0}
+            frequency: 12
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties:
+          - id: f9acaca0d2a74dc28ef6abe1cbe0c0bd
+            property: 3
+            enabled: 1
+            keys:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0.6
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1.4
+                value: 1.1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 2.2
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 3
+                value: 1.1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 3.8
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            before: 0
+            after: 1
+          - id: 6c1b04003f5b4f2f8da244e0d999250f
+            property: 4
+            enabled: 1
+            keys:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0.6
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1.4
+                value: 1.1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 2.2
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 3
+                value: 1.1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 3.8
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            before: 0
+            after: 1
+        - name: "\u6B63\u6587"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 48
+          alignment: 514
+          size: {x: 900, y: 300}
+          position: {x: 370, y: 20}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u9010\u5B57\u6D6E\u51FA"
+            id: cf8e2ec996bb4250b8d730912a779004
+            effect: 4
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.3
+            duration: 2.2
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 1
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 1
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 370, y: 20}
+            toPosition: {x: 370, y: 20}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 20
+            characterDuration: 0.15
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          - name: "\u6B63\u5F26\u6CE2\u6D6A"
+            id: 502840e524ea4281ad0cb13e05872948
+            effect: 3
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 2.5
+            duration: 3.5
+            holdEnd: 0
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 370, y: 20}
+            toPosition: {x: 370, y: 20}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 0, y: 18}
+            frequency: 4
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u9707\u5C4F"
+          objectId: 
+          type: 2
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 600, y: 400}
+          position: {x: 0, y: 0}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u5168\u5C4F\u9707\u52A8"
+            id: 290bce3b9ea24a229d3e59fef8720935
+            effect: 2
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 2.5
+            duration: 1.2
+            holdEnd: 0
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 0, y: 0}
+            toPosition: {x: 0, y: 0}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 22, y: 14}
+            frequency: 12
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        waits:
+        - id: 511e32a8efb4464ab9b5e1b8ad9906fd
+          name: "\u505C\u7559\u89C2\u5BDF"
+          time: 4.8
+          autoDelay: 2.5
+          waitForVoice: 0
+        audio:
+        - id: 22684ac5eca2423d80da7ff392ca3af6
+          name: "\u8282\u62CD\u97F3\u6548"
+          kind: 1
+          clip: {fileID: 8300000, guid: dfbec2b6ee3afc840977865f4c3ab704, type: 3}
+          start: 2.5
+          duration: 0.5
+          offset: 0
+          volume: 0.8
+          loop: 0
+          volumeCurve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 1
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+    - nodeId: 7a42ac3404bc4229b1043eb06b4bc120
+      speakerName: "\u5F15\u5BFC\u8005"
+      text: "\u65C5\u7A0B\u7684\u4E0B\u4E00\u6B65\uFF0C\u7531\u4F60\u6765\u51B3\u5B9A\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices:
+      - text: "\u542C\u542C\u65C5\u4EBA\u7684\u89C1\u95FB"
+        targetNodeId: 977e8fc423f94f0d89731b501f4e008c
+        jumpToNode: -1
+        reportCustomId: 0
+        branchId: 400011
+      - text: "\u770B\u770B\u6DF1\u85CF\u7684\u79D8\u5B9D"
+        targetNodeId: 702caf04bef2468298e79a38d2b933d2
+        jumpToNode: -1
+        reportCustomId: 0
+        branchId: 400012
+      - text: "\u76F4\u63A5\u8E0F\u4E0A\u5F81\u7A0B"
+        targetNodeId: e649676b8f34465bafb3755a91e42f39
+        jumpToNode: -1
+        reportCustomId: 90001
+        branchId: 0
+      timeline:
+        canvasSize: {x: 1920, y: 1080}
+        duration: 3.5
+        waitForInput: 0
+        explicitDuration: 0
+        inheritStage: 1
+        tracks:
+        - name: "\u5F15\u5BFC\u8005"
+          objectId: guide
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 1
+          inheritPose: 1
+          sprite: {fileID: 21300000, guid: 9f806f06f51b3ad4199dc1f57a90fe7c, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 780, y: 780}
+          position: {x: -540, y: -240}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips: []
+          properties: []
+        - name: "\u6B63\u6587"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 50
+          alignment: 514
+          size: {x: 900, y: 260}
+          position: {x: 370, y: 0}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u9010\u5B57\u6D6E\u51FA"
+            id: f71dda3c132d47ccb199f88127a45091
+            effect: 4
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.2
+            duration: 1.1227273
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 1
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 1
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 370, y: 0}
+            toPosition: {x: 370, y: 0}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 22
+            characterDuration: 0.15
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        waits: []
+        audio: []
+    - nodeId: 977e8fc423f94f0d89731b501f4e008c
+      speakerName: "\u65C5\u4EBA"
+      text: "\u6211\u8D70\u8FC7\u5317\u5883\u7684\u98CE\u96EA\uFF0C\u4E5F\u89C1\u8FC7\u5357\u6E2F\u7684\u706F\u706B\u3002\u6240\u6709\u7684\u6545\u4E8B\uFF0C\u90FD\u503C\u5F97\u88AB\u6162\u6162\u8BB2\u8FF0\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices:
+      - text: "\u56DE\u5230\u6289\u62E9"
+        targetNodeId: 7a42ac3404bc4229b1043eb06b4bc120
+        jumpToNode: -1
+        reportCustomId: 0
+        branchId: 0
+      - text: "\u7EE7\u7EED\u4E0A\u8DEF"
+        targetNodeId: e649676b8f34465bafb3755a91e42f39
+        jumpToNode: -1
+        reportCustomId: 0
+        branchId: 0
+      timeline:
+        canvasSize: {x: 1920, y: 1080}
+        duration: 5.5
+        waitForInput: 1
+        explicitDuration: 0
+        inheritStage: 1
+        tracks:
+        - name: "\u5F15\u5BFC\u8005"
+          objectId: guide
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 1
+          inheritPose: 1
+          sprite: {fileID: 21300000, guid: 9f806f06f51b3ad4199dc1f57a90fe7c, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 780, y: 780}
+          position: {x: -540, y: -240}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u8BA9\u51FA\u4E2D\u592E"
+            id: 18070917250447bcaa0e9f0533c3cd4e
+            effect: 0
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0
+            duration: 1.2
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: -540, y: -240}
+            toPosition: {x: -820, y: -240}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u65C5\u4EBA"
+          objectId: traveler
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 21300000, guid: 9f806f06f51b3ad4199dc1f57a90fe7c, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 640, y: 640}
+          position: {x: 330, y: -260}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u81EA\u4E0A\u65B9\u843D\u4E0B"
+            id: 4550d5cc03104dc6ab0377aad39ac84f
+            effect: 0
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.4
+            duration: 1.2
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 330, y: 40}
+            toPosition: {x: 330, y: -260}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          - name: "\u73B0\u8EAB\u6DE1\u5165"
+            id: 2d7cc299101f4ef487f850182065b872
+            effect: 1
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.4
+            duration: 1.4
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 330, y: -260}
+            toPosition: {x: 330, y: -260}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u6B63\u6587"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 46
+          alignment: 514
+          size: {x: 1100, y: 240}
+          position: {x: -80, y: 260}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u9010\u5B57\u5F39\u51FA"
+            id: 52b6344a56404cd792acac4a1e17ff7c
+            effect: 4
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.8
+            duration: 2.75
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 1
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 1
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: -80, y: 130}
+            toPosition: {x: -80, y: 130}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 16
+            characterDuration: 0.3
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0.6
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 0.55
+                value: 1.3
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        waits: []
+        audio: []
+    - nodeId: 702caf04bef2468298e79a38d2b933d2
+      speakerName: "\u5F15\u5BFC\u8005"
+      text: "\u5C18\u5C01\u7684\u5B9D\u7BB1\u91CC\uFF0C\u85CF\u7740\u70B9\u4EAE\u821E\u53F0\u7684\u5149\u8292\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices:
+      - text: "\u56DE\u5230\u6289\u62E9"
+        targetNodeId: 7a42ac3404bc4229b1043eb06b4bc120
+        jumpToNode: -1
+        reportCustomId: 0
+        branchId: 0
+      - text: "\u7EE7\u7EED\u4E0A\u8DEF"
+        targetNodeId: e649676b8f34465bafb3755a91e42f39
+        jumpToNode: -1
+        reportCustomId: 0
+        branchId: 0
+      timeline:
+        canvasSize: {x: 1920, y: 1080}
+        duration: 5
+        waitForInput: 1
+        explicitDuration: 0
+        inheritStage: 0
+        tracks:
+        - name: "\u80CC\u666F"
+          objectId: 
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 21300000, guid: 033b3b2bc461c57449ceb41c9f6b0f0e, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 2048, y: 1080}
+          position: {x: 0, y: 0}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 0.22, g: 0.2, b: 0.28, a: 1}
+          clips: []
+          properties: []
+        - name: "\u5B9D\u7BB1"
+          objectId: chest
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 21300000, guid: 314f9b1489c552a4caf7840ec0bbad49, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 300, y: 300}
+          position: {x: 0, y: 60}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u663E\u73B0"
+            id: 6df1b02d4c734fbea7953b169c42d1f5
+            effect: 1
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.3
+            duration: 1
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 0, y: 60}
+            toPosition: {x: 0, y: 60}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          - name: "\u8822\u8822\u6B32\u52A8"
+            id: 6d1f6d07fbac46579dc80f6c13308e91
+            effect: 2
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 2
+            duration: 1.5
+            holdEnd: 0
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 0, y: 60}
+            toPosition: {x: 0, y: 60}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 0, y: 16}
+            frequency: 12
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u79D8\u5B9D\u95EA\u5149"
+          objectId: 
+          type: 2
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 600, y: 400}
+          position: {x: 0, y: 0}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 0.62, b: 0.25, a: 1}
+          clips:
+          - name: "\u6696\u8272\u95EA\u5149"
+            id: f63ab6997e4d405a80e9ffa48d27a5fe
+            effect: 5
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 1.8
+            duration: 0.8
+            holdEnd: 0
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 0, y: 0}
+            toPosition: {x: 0, y: 0}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0.55
+            toOpacity: 0
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u6B63\u6587"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 46
+          alignment: 514
+          size: {x: 1100, y: 200}
+          position: {x: 0, y: -260}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u9010\u5B57\u5F39\u51FA"
+            id: 3bbc38d438f54fa095b021d119049fbb
+            effect: 4
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.5
+            duration: 1.6666666
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 1
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 1
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 0, y: -260}
+            toPosition: {x: 0, y: -260}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 18
+            characterDuration: 0.3
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0.6
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 0.55
+                value: 1.3
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        waits: []
+        audio: []
+    - nodeId: e649676b8f34465bafb3755a91e42f39
+      speakerName: "\u5F15\u5BFC\u8005"
+      text: "\u6F14\u793A\u5230\u6B64\u7ED3\u675F\u3002\u65B0\u7684\u5F81\u7A0B\uFF0C\u6B63\u7B49\u4F60\u63D0\u7B14\u5199\u4E0B\u771F\u6B63\u7684\u6545\u4E8B\u3002"
+      portraitOps: []
+      speakerSlot: 0
+      background: 
+      bgm: 
+      sfx: 
+      screenEffect: 0
+      effectDuration: 0.4
+      choices: []
+      timeline:
+        canvasSize: {x: 1920, y: 1080}
+        duration: 4.5
+        waitForInput: 1
+        explicitDuration: 0
+        inheritStage: 0
+        tracks:
+        - name: "\u80CC\u666F"
+          objectId: 
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 21300000, guid: 033b3b2bc461c57449ceb41c9f6b0f0e, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 2048, y: 1080}
+          position: {x: 0, y: 0}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 0.3, g: 0.3, b: 0.34, a: 1}
+          clips: []
+          properties: []
+        - name: "\u5F15\u5BFC\u8005"
+          objectId: guide
+          type: 0
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 21300000, guid: 9f806f06f51b3ad4199dc1f57a90fe7c, type: 3}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 0}
+          fontSize: 48
+          alignment: 514
+          size: {x: 780, y: 780}
+          position: {x: -540, y: -240}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u8C22\u5E55\u79BB\u573A"
+            id: 0e108990cdc545aab71772e8ade8a6e5
+            effect: 0
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.3
+            duration: 1.9
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: -540, y: -240}
+            toPosition: {x: -1040, y: -240}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          - name: "\u8C22\u5E55\u6DE1\u51FA"
+            id: aaa8a2de42c443f68679bdfe00b96911
+            effect: 1
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.3
+            duration: 1.7
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: -540, y: -240}
+            toPosition: {x: -540, y: -240}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 1
+            toOpacity: 0
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u6B63\u6587"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u6F14\u51FA\u6587\u5B57"
+          useNodeText: 1
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 48
+          alignment: 514
+          size: {x: 900, y: 300}
+          position: {x: 370, y: -30}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 1, b: 1, a: 1}
+          clips:
+          - name: "\u9010\u5B57\u6D6E\u51FA"
+            id: 03e454ccf9f2411f8782df487e66d553
+            effect: 4
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 0.4
+            duration: 1.9611111
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 1
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 1
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 370, y: -30}
+            toPosition: {x: 370, y: -30}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 18
+            characterDuration: 0.15
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          - name: "\u6B63\u6587\u6DE1\u51FA"
+            id: 7a82cd36a93647e9b52824781a8eb614
+            effect: 1
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 2.4
+            duration: 1.4
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 370, y: -30}
+            toPosition: {x: 370, y: -30}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 1
+            toOpacity: 0
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        - name: "\u843D\u5E55"
+          objectId: 
+          type: 1
+          muted: 0
+          locked: 0
+          layeredEffects: 0
+          ambientMotion: 0
+          persistAcrossNodes: 0
+          inheritPose: 0
+          sprite: {fileID: 0}
+          text: "\u2014\u2014 \u7B2C\u4E00\u5E55 \u5B8C \u2014\u2014"
+          useNodeText: 0
+          font: {fileID: 11400000, guid: 7f598671be7d17c4199988d2e1d0a0b9, type: 2}
+          fontSize: 36
+          alignment: 514
+          size: {x: 900, y: 80}
+          position: {x: 0, y: -400}
+          rotation: 0
+          scale: {x: 1, y: 1}
+          color: {r: 1, g: 0.83, b: 0.5, a: 1}
+          clips:
+          - name: "\u843D\u5E55\u6D6E\u73B0"
+            id: fa56c1859cd74e8498bb006b98944877
+            effect: 1
+            enabled: 1
+            holdStart: 1
+            fitTextDuration: 1
+            start: 2.6
+            duration: 1.4
+            holdEnd: 1
+            curve:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            fromPosition: {x: 0, y: -400}
+            toPosition: {x: 0, y: -400}
+            fromRotation: 0
+            toRotation: 0
+            fromScale: {x: 1, y: 1}
+            toScale: {x: 1, y: 1}
+            fromOpacity: 0
+            toOpacity: 1
+            amplitude: {x: 20, y: 0}
+            frequency: 6
+            characterPhase: 0.6
+            charactersPerSecond: 28
+            characterDuration: 0.2
+            characterOffset: {x: 0, y: -20}
+            characterScale:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+            characterOpacity:
+              serializedVersion: 2
+              m_Curve:
+              - serializedVersion: 3
+                time: 0
+                value: 0
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              - serializedVersion: 3
+                time: 1
+                value: 1
+                inSlope: 0
+                outSlope: 0
+                tangentMode: 0
+                weightedMode: 0
+                inWeight: 0
+                outWeight: 0
+              m_PreInfinity: 2
+              m_PostInfinity: 2
+              m_RotationOrder: 4
+          properties: []
+        waits: []
+        audio: []

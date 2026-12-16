@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9214e277728350b49a2dcbd86706bb09, type: 3}
+  m_Name: "\u573A\u666F\u4EA4\u4E92\u7269_50133"
+  m_EditorClassIdentifier: 
+  config:
+    id: 50133
+    title: "\u6CBB\u7597\u836F\u6C34"
+    priceText: 
+    hoverTips: "\u53EF\u62FE\u53D6\uFF1A\u6CBB\u7597\u836F\u6C34"
+    imagePath: InteractiveIcon/I_4031
+    prefabPath: 
+    type: 1
+    synthesisResultId: 0
+    consumeOnInteract: 1
+    locations: []
+    pickupId: 4031
+    pickupIsEquip: 0
+    pickupCount: 1
+    pickupTarget: 0
+    pickupEquipOwnerUnitId: 0
+    costGold: 0
+    costItems: []
+    autoCollectOnLeave: 0
+    scriptId: 0
+    scriptIds: 
+    deliverQuests: []
+    quests: []
+    unitKind: 0
+    unitId: 0
+    neutralKind: 0
+    chestLoots: []
+    chestDropMin: 1
+    chestDropMax: 1
+    chestTarget: 0
+    chestLootPrefabPath: 
+    groupEffectType: 0
+    groupEffectValue: 0
+    portalKind: 0
+    portalRefId: 0
+    reports: []
+    cancelReports: []

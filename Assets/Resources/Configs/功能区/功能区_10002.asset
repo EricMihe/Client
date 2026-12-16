@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02a754f130ccf2440ba9eca756fce625, type: 3}
+  m_Name: "\u529F\u80FD\u533A_10002"
+  m_EditorClassIdentifier: 
+  config:
+    id: 10002
+    name: "\u5927\u8857"
+    tips: "\u4EBA\u6765\u4EBA\u5F80\u7684\u4E3B\u8857 \u5F80\u540E\u4F1A\u6709\u66F4\u591A\u53BB\u5904"
+    kind: 1
+    refId: 0
+    sceneName: P_10002
+    openByDefault: 1
+    unlockEventId: 0

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9214e277728350b49a2dcbd86706bb09, type: 3}
+  m_Name: 场景交互物_50003
+  m_EditorClassIdentifier:
+  config:
+    id: 50003
+    title: 通往大街的传送门
+    priceText:
+    hoverTips: 踏入即可前往大街
+    imagePath:
+    prefabPath:
+    type: 5
+    synthesisResultId: 0
+    consumeOnInteract: 0
+    portalKind: 1
+    portalRefId: 10002
